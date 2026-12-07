@@ -1,0 +1,4 @@
+openpyxl>=3.1,<4
+# 仅真实模式需要（演示模式不依赖以下库）：
+# requests>=2.31
+# beautifulsoup4>=4.12
